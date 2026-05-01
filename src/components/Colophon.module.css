@@ -1,0 +1,22 @@
+.colophon {
+  padding: 28px var(--pad-x);
+  border-top: 1px solid var(--ink);
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.value {
+  color: var(--ink);
+}
+
+@media (max-width: 600px) {
+  .colophon {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

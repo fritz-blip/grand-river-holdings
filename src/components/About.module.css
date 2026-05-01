@@ -1,0 +1,229 @@
+.sec {
+  padding: var(--pad-section) var(--pad-x);
+  border-bottom: 1px solid var(--rule);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 64px;
+  margin-bottom: 64px;
+  align-items: end;
+}
+
+.label {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  color: var(--moss);
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.num {
+  font-family: var(--serif);
+  font-size: 110px;
+  line-height: 0.85;
+  color: var(--moss);
+  font-style: italic;
+  letter-spacing: -0.03em;
+}
+
+.head h2 {
+  font-family: var(--serif);
+  font-size: 44px;
+  line-height: 1.08;
+  letter-spacing: -0.018em;
+  margin: 0;
+  font-weight: 400;
+}
+
+.head h2 em {
+  font-style: italic;
+  color: var(--moss);
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 56px;
+}
+
+.cols p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.lede {
+  font-family: var(--serif);
+  font-size: 21px !important;
+  line-height: 1.4 !important;
+  color: var(--ink) !important;
+}
+
+/* Founder */
+.founder {
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 64px;
+  align-items: stretch;
+  border-top: 1px solid var(--ink);
+  padding-top: 48px;
+}
+
+.role {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.founderText h3 {
+  font-family: var(--serif);
+  font-size: 38px;
+  margin: 12px 0 28px;
+  letter-spacing: -0.015em;
+  font-weight: 400;
+}
+
+.founderText p {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+  max-width: 580px;
+}
+
+.creds {
+  margin-top: 28px;
+  display: flex;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.creds div {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border: 1px solid var(--rule);
+  color: var(--ink);
+}
+
+.portrait {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  border: 1px solid var(--rule);
+  filter: grayscale(100%);
+  align-self: start;
+}
+
+/* Riverway card */
+.riverway {
+  margin-top: 64px;
+  background: var(--bone-2);
+  border: 1px solid var(--rule);
+  padding: 44px 48px;
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 36px;
+  align-items: center;
+}
+
+.riverwayMark {
+  font-family: var(--serif);
+  font-size: 56px;
+  font-style: italic;
+  color: var(--moss);
+  line-height: 1;
+}
+
+.riverwayLabel {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.riverwayBody h3 {
+  font-family: var(--serif);
+  font-size: 26px;
+  margin: 6px 0 8px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+.riverwayBody p {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  margin: 0;
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+.visit {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  padding: 14px 22px;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  background: var(--bone);
+  transition: background 120ms ease;
+  white-space: nowrap;
+}
+
+.visit:hover {
+  background: var(--bone-2);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .head {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .num {
+    font-size: 72px;
+  }
+
+  .head h2 {
+    font-size: 36px;
+  }
+
+  .cols {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .founder {
+    grid-template-columns: 1fr;
+  }
+
+  .portrait {
+    min-height: 200px;
+  }
+
+  .riverway {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .riverway {
+    padding: 32px 24px;
+  }
+}

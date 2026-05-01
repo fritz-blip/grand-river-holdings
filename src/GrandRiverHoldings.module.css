@@ -1,0 +1,14 @@
+.page {
+  font-size: 16px;
+  line-height: 1.55;
+  background: var(--bone);
+  color: var(--ink);
+  min-height: 100vh;
+  /* Smooth scroll for anchor links */
+  scroll-behavior: smooth;
+}
+
+/* Apply smooth scroll on the html element instead so it works across browsers */
+:global(html) {
+  scroll-behavior: smooth;
+}

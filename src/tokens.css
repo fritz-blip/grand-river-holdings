@@ -1,0 +1,48 @@
+/* Grand River Holdings — design tokens */
+
+:root {
+  --ink: oklch(24% 0.035 155);
+  --ink-soft: oklch(34% 0.04 155);
+  --moss: oklch(42% 0.06 155);
+  --moss-mid: oklch(58% 0.05 155);
+  --moss-line: oklch(78% 0.03 155);
+  --bone: oklch(96.5% 0.008 90);
+  --bone-2: oklch(93.5% 0.012 90);
+  --bone-3: oklch(89% 0.015 90);
+  --rule: oklch(82% 0.015 90);
+
+  --serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Inter', -apple-system, system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --pad-x: 96px;
+  --pad-section: 110px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bone);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: 'ss01', 'cv11';
+}
+
+/* Responsive padding */
+@media (max-width: 960px) {
+  :root {
+    --pad-x: 48px;
+    --pad-section: 72px;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --pad-x: 24px;
+    --pad-section: 56px;
+  }
+}

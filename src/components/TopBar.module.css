@@ -1,0 +1,28 @@
+.top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 22px var(--pad-x);
+  align-items: baseline;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--moss);
+}
+
+.left {
+  display: flex;
+  gap: 28px;
+}
+
+.left span {
+  color: var(--ink);
+}
+
+@media (max-width: 600px) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}
