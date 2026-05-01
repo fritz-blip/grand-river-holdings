@@ -68,7 +68,7 @@ export default function About({ showRiverway = true }) {
               first operating brand of the Grand River platform.
             </p>
           </div>
-          <button className={styles.visit}>Visit Riverway ↗</button>
+          <a href="https://riverwaytech.com" target="_blank" rel="noopener noreferrer" className={styles.visit}>Visit Riverway ↗</a>
         </div>
       )}
     </section>

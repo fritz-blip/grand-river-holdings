@@ -14,10 +14,15 @@ export default function Contact() {
     return e;
   }
 
-  function handleSubmit(evt) {
+  async function handleSubmit(evt) {
     evt.preventDefault();
     const e = validate();
     if (Object.keys(e).length) { setErrors(e); return; }
+    await fetch('/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ 'form-name': 'contact', ...fields }).toString(),
+    });
     setSubmitted(true);
   }
 
@@ -45,7 +50,8 @@ export default function Contact() {
             <p>All conversations are treated with strict confidentiality.</p>
           </div>
         ) : (
-          <form className={styles.form} onSubmit={handleSubmit} noValidate>
+          <form className={styles.form} onSubmit={handleSubmit} noValidate name="contact" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact" />
             <input
               className={`${styles.input} ${errors.name ? styles.inputError : ''}`}
               placeholder="Your name"
@@ -84,7 +90,7 @@ export default function Contact() {
           </p>
           <div className={styles.directItem}>
             <div className={styles.directLabel}>Direct Email</div>
-            <div className={styles.directValue}>fritz@grandriverholdings.com</div>
+            <div className={styles.directValue}>contact@grandriverholdings.com</div>
           </div>
           <div className={styles.directItem}>
             <div className={styles.directLabel}>LinkedIn</div>
